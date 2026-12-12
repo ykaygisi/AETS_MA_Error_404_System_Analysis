@@ -25,7 +25,7 @@ Grundlage: [Ziele-Mittel-Hierarchie](goal_hierarchy.md)
 | SH-04 | Bundesagentur für Arbeit | Stellendatenanbieter | System |
 | SH-05 | LLM-Anbieter | KI-Dienstanbieter | System |
 | SH-06 | E-Mail-Provider | Kommunikationsdienstanbieter | System |
-| SH-07 | Projektteam (I, Y, P) | Entwicklung und Test | Projekt |
+| SH-07 | Projektteam | Entwicklung und Test | Projekt |
 | SH-08 | Verantwortliche der Betriebsinfrastruktur | Bereitstellung der Betriebsumgebung | System |
 
 ### 2.1 Stakeholderübersicht
