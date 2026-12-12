@@ -3,7 +3,7 @@
 | Merkmal | Beschreibung |
 |---|---|
 | Projekt | RPi-JUS |
-| Verantwortlich | Y – System Analyst |
+| Verantwortlich | Yigit – System Analyst |
 | Version | v0.1 |
 | Status | Entwurf zur Abstimmung |
 
